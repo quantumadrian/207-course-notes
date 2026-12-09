@@ -26,6 +26,12 @@ public class FirstLetters {
      */
     public static String firstLetters(String words) {
         // TODO: complete
-        return "";
+        String[] wordList = words.split(" ");
+        StringBuilder result = new StringBuilder();
+
+        for (String word: wordList) {
+            result.append(word.charAt(0));
+        }
+        return result.toString();
     }
 }
